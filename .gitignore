@@ -1,0 +1,16 @@
+# Dependencies & Build Artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local Secrets, Databases & Environment
+.env
+backend/.secret_key
+backend/promptshield.db
+*.db
+*.sqlite
+*.zip
+frontend/.vite/
